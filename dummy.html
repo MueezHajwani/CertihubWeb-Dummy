@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>CertiHub Web</title>
+    <style>
+      body {
+        background: #1c1c28;
+        color: white;
+        font-family: Arial;
+        text-align: center;
+        margin-top: 50px;
+      }
+      input,
+      button {
+        margin: 10px;
+        padding: 10px;
+        font-size: 18px;
+      }
+      button {
+        background: #1ec1cb;
+        color: #1c1c28;
+        border: none;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>🎓 CertiHub Web</h1>
+    <form action="/generate" method="post" enctype="multipart/form-data">
+      <label>Upload Template (JPG/PNG):</label><br />
+      <input type="file" name="template" accept=".jpg,.png" required /><br />
+
+      <label>Upload Names File (.txt / .xlsx / .pdf):</label><br />
+      <input
+        type="file"
+        name="names_file"
+        accept=".txt,.xlsx,.pdf"
+        required
+      /><br />
+
+      <label>Font Size:</label>
+      <input type="number" name="font_size" value="40" /><br />
+
+      <label>Text Color:</label>
+      <input type="text" name="color" value="black" /><br />
+
+      <label>Text Position (X, Y):</label><br />
+      <input type="number" name="pos_x" value="600" />
+      <input type="number" name="pos_y" value="300" /><br />
+
+      <button type="submit">Generate Certificates</button>
+    </form>
+  </body>
+</html>
